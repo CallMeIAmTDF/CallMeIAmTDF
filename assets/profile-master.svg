@@ -687,7 +687,7 @@
       <g transform="translate(0, 62)">
         <rect x="0" y="0" width="348" height="64" rx="14" fill="#1b1030" fill-opacity="0.86" stroke="#ff9e64" stroke-opacity="0.28" stroke-width="1"/>
         <path d="M24 22 H38 V42 H24 Z M28 27 H34 M28 33 H34" stroke="#ff9e64" stroke-width="1.8" fill="none" stroke-linecap="round"/>
-        <text x="54" y="30" class="metric-val">84 Public &amp; 22 Private</text>
+        <text x="54" y="30" class="metric-val">87 Public &amp; 22 Private</text>
         <text x="54" y="49" class="metric-lbl">OWNED &amp; COLLABORATOR REPOSITORIES</text>
 
         <rect x="370" y="0" width="348" height="64" rx="14" fill="#1b1030" fill-opacity="0.86" stroke="#f7768e" stroke-opacity="0.28" stroke-width="1"/>
@@ -710,20 +710,20 @@
         <text x="1088" y="-9" text-anchor="end" class="metric-lbl">100.0% NORMALIZED</text>
         <rect x="0" y="0" width="1088" height="14" rx="7" fill="#0d071a"/>
         <g clip-path="url(#multiBarClip)">
-          <rect x="0.0" y="0" width="482.8" height="14" fill="#7aa2f7" opacity="0.95">
-        <title>TypeScript / JS: 44.4% (39 repos)</title>
+          <rect x="0.0" y="0" width="476.7" height="14" fill="#7aa2f7" opacity="0.95">
+        <title>TypeScript / JS: 43.8% (41 repos)</title>
       </rect>
-          <rect x="482.8" y="0" width="279.6" height="14" fill="#ff9e64" opacity="0.95">
-        <title>Java: 25.7% (26 repos)</title>
+          <rect x="476.7" y="0" width="262.1" height="14" fill="#ff9e64" opacity="0.95">
+        <title>Java: 24.1% (26 repos)</title>
       </rect>
-          <rect x="762.4" y="0" width="221.7" height="14" fill="#e0af68" opacity="0.95">
-        <title>Python: 20.4% (26 repos)</title>
+          <rect x="738.9" y="0" width="214.4" height="14" fill="#e0af68" opacity="0.95">
+        <title>Python: 19.7% (27 repos)</title>
       </rect>
-          <rect x="984.1" y="0" width="54.7" height="14" fill="#bb9af7" opacity="0.95">
-        <title>PHP: 5.0% (4 repos)</title>
+          <rect x="953.2" y="0" width="83.5" height="14" fill="#7dcfff" opacity="0.95">
+        <title>Go: 7.7% (6 repos)</title>
       </rect>
-          <rect x="1038.8" y="0" width="49.2" height="14" fill="#ffbe98" opacity="0.95">
-        <title>Rust: 4.5% (3 repos)</title>
+          <rect x="1036.8" y="0" width="51.2" height="14" fill="#bb9af7" opacity="0.95">
+        <title>PHP: 4.7% (4 repos)</title>
       </rect>
         </g>
       </g>
@@ -737,12 +737,12 @@
             <rect x="0" y="-10" width="12" height="12" rx="3" transform="rotate(45 6 -4)" fill="#7aa2f7" opacity="0.3"/>
             <circle cx="6" cy="-4" r="3.5" fill="#7aa2f7"/>
             <text x="20" y="0" class="rank-lbl">RANK #01</text>
-            <text x="168" y="2" text-anchor="end" class="lang-pct" fill="#7aa2f7">44.4%</text>
+            <text x="168" y="2" text-anchor="end" class="lang-pct" fill="#7aa2f7">43.8%</text>
           </g>
           <text x="18" y="64" class="lang-name">TypeScript / JS</text>
-          <text x="18" y="86" class="lang-meta">39 repos &#183; 5 PR repo</text>
+          <text x="18" y="86" class="lang-meta">41 repos &#183; 5 PR repo</text>
           <rect x="18" y="102" width="168" height="6" rx="3" fill="#0e071c"/>
-          <rect x="18" y="102" width="75" height="6" rx="3" fill="#7aa2f7"/>
+          <rect x="18" y="102" width="74" height="6" rx="3" fill="#7aa2f7"/>
         </g>
 
         <g transform="translate(221, 0)">
@@ -751,12 +751,12 @@
             <rect x="0" y="-10" width="12" height="12" rx="3" transform="rotate(45 6 -4)" fill="#ff9e64" opacity="0.3"/>
             <circle cx="6" cy="-4" r="3.5" fill="#ff9e64"/>
             <text x="20" y="0" class="rank-lbl">RANK #02</text>
-            <text x="168" y="2" text-anchor="end" class="lang-pct" fill="#ff9e64">25.7%</text>
+            <text x="168" y="2" text-anchor="end" class="lang-pct" fill="#ff9e64">24.1%</text>
           </g>
           <text x="18" y="64" class="lang-name">Java</text>
           <text x="18" y="86" class="lang-meta">26 repos &#183; 1 PR repo</text>
           <rect x="18" y="102" width="168" height="6" rx="3" fill="#0e071c"/>
-          <rect x="18" y="102" width="43" height="6" rx="3" fill="#ff9e64"/>
+          <rect x="18" y="102" width="40" height="6" rx="3" fill="#ff9e64"/>
         </g>
 
         <g transform="translate(442, 0)">
@@ -765,40 +765,40 @@
             <rect x="0" y="-10" width="12" height="12" rx="3" transform="rotate(45 6 -4)" fill="#e0af68" opacity="0.3"/>
             <circle cx="6" cy="-4" r="3.5" fill="#e0af68"/>
             <text x="20" y="0" class="rank-lbl">RANK #03</text>
-            <text x="168" y="2" text-anchor="end" class="lang-pct" fill="#e0af68">20.4%</text>
+            <text x="168" y="2" text-anchor="end" class="lang-pct" fill="#e0af68">19.7%</text>
           </g>
           <text x="18" y="64" class="lang-name">Python</text>
-          <text x="18" y="86" class="lang-meta">26 repos &#183; 1 PR repo</text>
+          <text x="18" y="86" class="lang-meta">27 repos &#183; 1 PR repo</text>
           <rect x="18" y="102" width="168" height="6" rx="3" fill="#0e071c"/>
-          <rect x="18" y="102" width="34" height="6" rx="3" fill="#e0af68"/>
+          <rect x="18" y="102" width="33" height="6" rx="3" fill="#e0af68"/>
         </g>
 
         <g transform="translate(663, 0)">
+          <rect x="0" y="0" width="204" height="126" rx="14" fill="#1b1030" fill-opacity="0.88" stroke="#7dcfff" stroke-opacity="0.4" stroke-width="1.2"/>
+          <g transform="translate(18, 24)">
+            <rect x="0" y="-10" width="12" height="12" rx="3" transform="rotate(45 6 -4)" fill="#7dcfff" opacity="0.3"/>
+            <circle cx="6" cy="-4" r="3.5" fill="#7dcfff"/>
+            <text x="20" y="0" class="rank-lbl">RANK #04</text>
+            <text x="168" y="2" text-anchor="end" class="lang-pct" fill="#7dcfff">7.7%</text>
+          </g>
+          <text x="18" y="64" class="lang-name">Go</text>
+          <text x="18" y="86" class="lang-meta">6 repositories</text>
+          <rect x="18" y="102" width="168" height="6" rx="3" fill="#0e071c"/>
+          <rect x="18" y="102" width="14" height="6" rx="3" fill="#7dcfff"/>
+        </g>
+
+        <g transform="translate(884, 0)">
           <rect x="0" y="0" width="204" height="126" rx="14" fill="#1b1030" fill-opacity="0.88" stroke="#bb9af7" stroke-opacity="0.4" stroke-width="1.2"/>
           <g transform="translate(18, 24)">
             <rect x="0" y="-10" width="12" height="12" rx="3" transform="rotate(45 6 -4)" fill="#bb9af7" opacity="0.3"/>
             <circle cx="6" cy="-4" r="3.5" fill="#bb9af7"/>
-            <text x="20" y="0" class="rank-lbl">RANK #04</text>
-            <text x="168" y="2" text-anchor="end" class="lang-pct" fill="#bb9af7">5.0%</text>
+            <text x="20" y="0" class="rank-lbl">RANK #05</text>
+            <text x="168" y="2" text-anchor="end" class="lang-pct" fill="#bb9af7">4.7%</text>
           </g>
           <text x="18" y="64" class="lang-name">PHP</text>
           <text x="18" y="86" class="lang-meta">4 repos &#183; 1 PR repo</text>
           <rect x="18" y="102" width="168" height="6" rx="3" fill="#0e071c"/>
           <rect x="18" y="102" width="14" height="6" rx="3" fill="#bb9af7"/>
-        </g>
-
-        <g transform="translate(884, 0)">
-          <rect x="0" y="0" width="204" height="126" rx="14" fill="#1b1030" fill-opacity="0.88" stroke="#ffbe98" stroke-opacity="0.4" stroke-width="1.2"/>
-          <g transform="translate(18, 24)">
-            <rect x="0" y="-10" width="12" height="12" rx="3" transform="rotate(45 6 -4)" fill="#ffbe98" opacity="0.3"/>
-            <circle cx="6" cy="-4" r="3.5" fill="#ffbe98"/>
-            <text x="20" y="0" class="rank-lbl">RANK #05</text>
-            <text x="168" y="2" text-anchor="end" class="lang-pct" fill="#ffbe98">4.5%</text>
-          </g>
-          <text x="18" y="64" class="lang-name">Rust</text>
-          <text x="18" y="86" class="lang-meta">3 repos &#183; 1 PR repo</text>
-          <rect x="18" y="102" width="168" height="6" rx="3" fill="#0e071c"/>
-          <rect x="18" y="102" width="14" height="6" rx="3" fill="#ffbe98"/>
         </g>
       </g>
     </g>
