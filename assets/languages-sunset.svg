@@ -710,10 +710,10 @@
         <text x="1088" y="-9" text-anchor="end" class="metric-lbl">100.0% NORMALIZED</text>
         <rect x="0" y="0" width="1088" height="14" rx="7" fill="#0d071a"/>
         <g clip-path="url(#multiBarClip)">
-          <rect x="0.0" y="0" width="436.0" height="14" fill="#7aa2f7" opacity="0.95">
+          <rect x="0.0" y="0" width="436.1" height="14" fill="#7aa2f7" opacity="0.95">
         <title>TypeScript / JS: 40.1% (43 repos)</title>
       </rect>
-          <rect x="436.0" y="0" width="232.9" height="14" fill="#ff9e64" opacity="0.95">
+          <rect x="436.1" y="0" width="232.9" height="14" fill="#ff9e64" opacity="0.95">
         <title>Java: 21.4% (26 repos)</title>
       </rect>
           <rect x="668.9" y="0" width="221.7" height="14" fill="#e0af68" opacity="0.95">
