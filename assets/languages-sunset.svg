@@ -710,19 +710,19 @@
         <text x="1088" y="-9" text-anchor="end" class="metric-lbl">100.0% NORMALIZED</text>
         <rect x="0" y="0" width="1088" height="14" rx="7" fill="#0d071a"/>
         <g clip-path="url(#multiBarClip)">
-          <rect x="0.0" y="0" width="436.3" height="14" fill="#7aa2f7" opacity="0.95">
+          <rect x="0.0" y="0" width="436.1" height="14" fill="#7aa2f7" opacity="0.95">
         <title>TypeScript / JS: 40.0% (46 repos)</title>
       </rect>
-          <rect x="436.3" y="0" width="230.4" height="14" fill="#e0af68" opacity="0.95">
+          <rect x="436.1" y="0" width="230.3" height="14" fill="#e0af68" opacity="0.95">
         <title>Python: 21.2% (32 repos)</title>
       </rect>
-          <rect x="666.7" y="0" width="208.9" height="14" fill="#ff9e64" opacity="0.95">
+          <rect x="666.4" y="0" width="208.8" height="14" fill="#ff9e64" opacity="0.95">
         <title>Java: 19.2% (26 repos)</title>
       </rect>
-          <rect x="875.6" y="0" width="110.5" height="14" fill="#ffbe98" opacity="0.95">
+          <rect x="875.1" y="0" width="110.5" height="14" fill="#ffbe98" opacity="0.95">
         <title>Rust: 10.2% (8 repos)</title>
       </rect>
-          <rect x="986.1" y="0" width="101.9" height="14" fill="#7dcfff" opacity="0.95">
+          <rect x="985.6" y="0" width="102.4" height="14" fill="#7dcfff" opacity="0.95">
         <title>Go: 9.4% (9 repos)</title>
       </rect>
         </g>
