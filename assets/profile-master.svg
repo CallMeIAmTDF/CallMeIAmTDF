@@ -687,7 +687,7 @@
       <g transform="translate(0, 62)">
         <rect x="0" y="0" width="348" height="64" rx="14" fill="#1b1030" fill-opacity="0.86" stroke="#ff9e64" stroke-opacity="0.28" stroke-width="1"/>
         <path d="M24 22 H38 V42 H24 Z M28 27 H34 M28 33 H34" stroke="#ff9e64" stroke-width="1.8" fill="none" stroke-linecap="round"/>
-        <text x="54" y="30" class="metric-val">94 Public &amp; 22 Private</text>
+        <text x="54" y="30" class="metric-val">94 Public &amp; 23 Private</text>
         <text x="54" y="49" class="metric-lbl">OWNED &amp; COLLABORATOR REPOSITORIES</text>
 
         <rect x="370" y="0" width="348" height="64" rx="14" fill="#1b1030" fill-opacity="0.86" stroke="#f7768e" stroke-opacity="0.28" stroke-width="1"/>
@@ -710,20 +710,20 @@
         <text x="1088" y="-9" text-anchor="end" class="metric-lbl">100.0% NORMALIZED</text>
         <rect x="0" y="0" width="1088" height="14" rx="7" fill="#0d071a"/>
         <g clip-path="url(#multiBarClip)">
-          <rect x="0.0" y="0" width="434.3" height="14" fill="#7aa2f7" opacity="0.95">
-        <title>TypeScript / JS: 39.8% (45 repos)</title>
+          <rect x="0.0" y="0" width="436.3" height="14" fill="#7aa2f7" opacity="0.95">
+        <title>TypeScript / JS: 40.0% (46 repos)</title>
       </rect>
-          <rect x="434.3" y="0" width="233.4" height="14" fill="#e0af68" opacity="0.95">
-        <title>Python: 21.5% (32 repos)</title>
+          <rect x="436.3" y="0" width="230.4" height="14" fill="#e0af68" opacity="0.95">
+        <title>Python: 21.2% (32 repos)</title>
       </rect>
-          <rect x="667.6" y="0" width="211.6" height="14" fill="#ff9e64" opacity="0.95">
-        <title>Java: 19.5% (26 repos)</title>
+          <rect x="666.7" y="0" width="208.9" height="14" fill="#ff9e64" opacity="0.95">
+        <title>Java: 19.2% (26 repos)</title>
       </rect>
-          <rect x="879.3" y="0" width="112.0" height="14" fill="#ffbe98" opacity="0.95">
-        <title>Rust: 10.3% (8 repos)</title>
+          <rect x="875.6" y="0" width="110.5" height="14" fill="#ffbe98" opacity="0.95">
+        <title>Rust: 10.2% (8 repos)</title>
       </rect>
-          <rect x="991.2" y="0" width="96.8" height="14" fill="#7dcfff" opacity="0.95">
-        <title>Go: 8.9% (8 repos)</title>
+          <rect x="986.1" y="0" width="101.9" height="14" fill="#7dcfff" opacity="0.95">
+        <title>Go: 9.4% (9 repos)</title>
       </rect>
         </g>
       </g>
@@ -737,10 +737,10 @@
             <rect x="0" y="-10" width="12" height="12" rx="3" transform="rotate(45 6 -4)" fill="#7aa2f7" opacity="0.3"/>
             <circle cx="6" cy="-4" r="3.5" fill="#7aa2f7"/>
             <text x="20" y="0" class="rank-lbl">RANK #01</text>
-            <text x="168" y="2" text-anchor="end" class="lang-pct" fill="#7aa2f7">39.8%</text>
+            <text x="168" y="2" text-anchor="end" class="lang-pct" fill="#7aa2f7">40.0%</text>
           </g>
           <text x="18" y="64" class="lang-name">TypeScript / JS</text>
-          <text x="18" y="86" class="lang-meta">45 repos &#183; 6 PR repo</text>
+          <text x="18" y="86" class="lang-meta">46 repos &#183; 6 PR repo</text>
           <rect x="18" y="102" width="168" height="6" rx="3" fill="#0e071c"/>
           <rect x="18" y="102" width="67" height="6" rx="3" fill="#7aa2f7"/>
         </g>
@@ -751,7 +751,7 @@
             <rect x="0" y="-10" width="12" height="12" rx="3" transform="rotate(45 6 -4)" fill="#e0af68" opacity="0.3"/>
             <circle cx="6" cy="-4" r="3.5" fill="#e0af68"/>
             <text x="20" y="0" class="rank-lbl">RANK #02</text>
-            <text x="168" y="2" text-anchor="end" class="lang-pct" fill="#e0af68">21.5%</text>
+            <text x="168" y="2" text-anchor="end" class="lang-pct" fill="#e0af68">21.2%</text>
           </g>
           <text x="18" y="64" class="lang-name">Python</text>
           <text x="18" y="86" class="lang-meta">32 repos &#183; 2 PR repo</text>
@@ -765,12 +765,12 @@
             <rect x="0" y="-10" width="12" height="12" rx="3" transform="rotate(45 6 -4)" fill="#ff9e64" opacity="0.3"/>
             <circle cx="6" cy="-4" r="3.5" fill="#ff9e64"/>
             <text x="20" y="0" class="rank-lbl">RANK #03</text>
-            <text x="168" y="2" text-anchor="end" class="lang-pct" fill="#ff9e64">19.5%</text>
+            <text x="168" y="2" text-anchor="end" class="lang-pct" fill="#ff9e64">19.2%</text>
           </g>
           <text x="18" y="64" class="lang-name">Java</text>
           <text x="18" y="86" class="lang-meta">26 repos &#183; 1 PR repo</text>
           <rect x="18" y="102" width="168" height="6" rx="3" fill="#0e071c"/>
-          <rect x="18" y="102" width="33" height="6" rx="3" fill="#ff9e64"/>
+          <rect x="18" y="102" width="32" height="6" rx="3" fill="#ff9e64"/>
         </g>
 
         <g transform="translate(663, 0)">
@@ -779,7 +779,7 @@
             <rect x="0" y="-10" width="12" height="12" rx="3" transform="rotate(45 6 -4)" fill="#ffbe98" opacity="0.3"/>
             <circle cx="6" cy="-4" r="3.5" fill="#ffbe98"/>
             <text x="20" y="0" class="rank-lbl">RANK #04</text>
-            <text x="168" y="2" text-anchor="end" class="lang-pct" fill="#ffbe98">10.3%</text>
+            <text x="168" y="2" text-anchor="end" class="lang-pct" fill="#ffbe98">10.2%</text>
           </g>
           <text x="18" y="64" class="lang-name">Rust</text>
           <text x="18" y="86" class="lang-meta">8 repos &#183; 1 PR repo</text>
@@ -793,12 +793,12 @@
             <rect x="0" y="-10" width="12" height="12" rx="3" transform="rotate(45 6 -4)" fill="#7dcfff" opacity="0.3"/>
             <circle cx="6" cy="-4" r="3.5" fill="#7dcfff"/>
             <text x="20" y="0" class="rank-lbl">RANK #05</text>
-            <text x="168" y="2" text-anchor="end" class="lang-pct" fill="#7dcfff">8.9%</text>
+            <text x="168" y="2" text-anchor="end" class="lang-pct" fill="#7dcfff">9.4%</text>
           </g>
           <text x="18" y="64" class="lang-name">Go</text>
-          <text x="18" y="86" class="lang-meta">8 repos &#183; 1 PR repo</text>
+          <text x="18" y="86" class="lang-meta">9 repos &#183; 1 PR repo</text>
           <rect x="18" y="102" width="168" height="6" rx="3" fill="#0e071c"/>
-          <rect x="18" y="102" width="15" height="6" rx="3" fill="#7dcfff"/>
+          <rect x="18" y="102" width="16" height="6" rx="3" fill="#7dcfff"/>
         </g>
       </g>
     </g>
