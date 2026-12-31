@@ -695,7 +695,7 @@
         <circle cx="396" cy="40" r="3.8" stroke="#f7768e" stroke-width="1.8" fill="none"/>
         <circle cx="410" cy="40" r="3.8" stroke="#f7768e" stroke-width="1.8" fill="none"/>
         <path d="M396 29 V36 M410 36 V29 C410 26 407 25 401 25" stroke="#f7768e" stroke-width="1.8" fill="none" stroke-linecap="round"/>
-        <text x="428" y="30" class="metric-val">31 Pull Requests (8 External)</text>
+        <text x="428" y="30" class="metric-val">32 Pull Requests (8 External)</text>
         <text x="428" y="49" class="metric-lbl">CROSS-PROJECT MERGE REQUESTS</text>
 
         <rect x="740" y="0" width="348" height="64" rx="14" fill="#1b1030" fill-opacity="0.86" stroke="#bb9af7" stroke-opacity="0.28" stroke-width="1"/>
