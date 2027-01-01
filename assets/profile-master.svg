@@ -713,13 +713,13 @@
           <rect x="0.0" y="0" width="436.1" height="14" fill="#7aa2f7" opacity="0.95">
         <title>TypeScript / JS: 40.0% (46 repos)</title>
       </rect>
-          <rect x="436.1" y="0" width="230.3" height="14" fill="#e0af68" opacity="0.95">
+          <rect x="436.1" y="0" width="230.2" height="14" fill="#e0af68" opacity="0.95">
         <title>Python: 21.2% (32 repos)</title>
       </rect>
           <rect x="666.4" y="0" width="208.8" height="14" fill="#ff9e64" opacity="0.95">
         <title>Java: 19.2% (26 repos)</title>
       </rect>
-          <rect x="875.1" y="0" width="110.5" height="14" fill="#ffbe98" opacity="0.95">
+          <rect x="875.2" y="0" width="110.5" height="14" fill="#ffbe98" opacity="0.95">
         <title>Rust: 10.2% (8 repos)</title>
       </rect>
           <rect x="985.6" y="0" width="102.4" height="14" fill="#7dcfff" opacity="0.95">
